@@ -1,0 +1,1557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta
+    name="description"
+    content="Estimate residential window replacement costs based on window style, size, materials, glass packages, installation requirements, and optional upgrades."
+  />
+
+  <title>Window Replacement Estimator</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="header-container">
+        <a class="brand" href="#top" aria-label="ClearView Window Solutions home">
+          <span class="brand-icon" aria-hidden="true">
+            <span class="window-pane pane-one"></span>
+            <span class="window-pane pane-two"></span>
+            <span class="window-pane pane-three"></span>
+            <span class="window-pane pane-four"></span>
+          </span>
+
+          <span class="brand-copy">
+            <span class="brand-name">ClearView</span>
+            <span class="brand-tagline">Window Solutions</span>
+          </span>
+        </a>
+
+        <div class="header-trust">
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">✓</span>
+            <span>Licensed Installation</span>
+          </div>
+
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">✓</span>
+            <span>Energy-Efficient Options</span>
+          </div>
+
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">✓</span>
+            <span>Free Estimates</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero-section">
+        <div class="hero-background-shape hero-shape-one"></div>
+        <div class="hero-background-shape hero-shape-two"></div>
+
+        <div class="hero-container">
+          <div class="hero-copy">
+            <div class="eyebrow">
+              <span class="eyebrow-icon" aria-hidden="true">✦</span>
+              Residential Window Planning Tool
+            </div>
+
+            <h1>Window Replacement Estimator</h1>
+
+            <p class="hero-description">
+              Build a personalized window replacement estimate using realistic
+              material, installation, efficiency, and upgrade options.
+            </p>
+
+            <div class="hero-benefits">
+              <div class="hero-benefit">
+                <span class="benefit-icon" aria-hidden="true">⚡</span>
+                <div>
+                  <strong>Instant Pricing</strong>
+                  <span>See your estimate update as you make selections.</span>
+                </div>
+              </div>
+
+              <div class="hero-benefit">
+                <span class="benefit-icon" aria-hidden="true">▦</span>
+                <div>
+                  <strong>Clear Breakdown</strong>
+                  <span>Understand materials, labor, upgrades, and fees.</span>
+                </div>
+              </div>
+
+              <div class="hero-benefit">
+                <span class="benefit-icon" aria-hidden="true">⌂</span>
+                <div>
+                  <strong>Homeowner Friendly</strong>
+                  <span>Simple choices with practical recommendations.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="house-scene">
+              <div class="sun-orb"></div>
+              <div class="cloud cloud-one"></div>
+              <div class="cloud cloud-two"></div>
+
+              <div class="house">
+                <div class="roof"></div>
+                <div class="chimney"></div>
+                <div class="house-body">
+                  <div class="display-window display-window-large">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+
+                  <div class="display-window display-window-small">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+
+                  <div class="front-door">
+                    <span class="door-window"></span>
+                    <span class="door-handle"></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="landscape">
+                <span class="shrub shrub-one"></span>
+                <span class="shrub shrub-two"></span>
+                <span class="shrub shrub-three"></span>
+              </div>
+            </div>
+
+            <div class="hero-floating-card efficiency-card">
+              <span class="floating-card-icon">↓</span>
+              <div>
+                <strong>Lower Energy Loss</strong>
+                <span>Upgrade glass performance</span>
+              </div>
+            </div>
+
+            <div class="hero-floating-card comfort-card">
+              <span class="floating-card-icon">☀</span>
+              <div>
+                <strong>Year-Round Comfort</strong>
+                <span>Reduce drafts and heat transfer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="estimator-section">
+        <div class="estimator-container">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">Plan Your Upgrade</span>
+              <h2>Build Your Window Estimate</h2>
+              <p>
+                Complete the sections below to create a realistic planning
+                estimate for your home.
+              </p>
+            </div>
+
+            <div class="estimate-status">
+              <span class="status-dot"></span>
+              <span>Live estimate active</span>
+            </div>
+          </div>
+
+          <div class="estimator-layout">
+            <form id="windowEstimatorForm" class="estimator-form" novalidate>
+              <section class="form-card">
+                <div class="card-heading">
+                  <div class="card-number">01</div>
+
+                  <div>
+                    <h3>Home & Project Details</h3>
+                    <p>
+                      Tell us about the property and your installation plans.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="form-grid form-grid-three">
+                  <div class="form-group">
+                    <label for="propertyType">Property Type</label>
+                    <div class="select-wrapper">
+                      <select id="propertyType" name="propertyType">
+                        <option value="single-family" selected>
+                          Single-Family Home
+                        </option>
+                        <option value="townhouse">Townhouse</option>
+                        <option value="condominium">Condominium</option>
+                        <option value="multi-unit">Multi-Unit Residence</option>
+                        <option value="rental">Rental Property</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="homeStories">Number of Stories</label>
+                    <div class="select-wrapper">
+                      <select id="homeStories" name="homeStories">
+                        <option value="1" selected>1 Story</option>
+                        <option value="2">2 Stories</option>
+                        <option value="3">3 Stories</option>
+                        <option value="4">4+ Stories</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="homeAge">Approximate Home Age</label>
+                    <div class="select-wrapper">
+                      <select id="homeAge" name="homeAge">
+                        <option value="newer">Less Than 10 Years</option>
+                        <option value="modern" selected>10–30 Years</option>
+                        <option value="older">31–50 Years</option>
+                        <option value="historic">More Than 50 Years</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="marketRegion">Pricing Region</label>
+                    <div class="select-wrapper">
+                      <select id="marketRegion" name="marketRegion">
+                        <option value="economy">Lower-Cost Market</option>
+                        <option value="average" selected>
+                          National Average Market
+                        </option>
+                        <option value="metro">Higher-Cost Metro Area</option>
+                        <option value="premium">Premium High-Cost Market</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="installationTiming">Preferred Timing</label>
+                    <div class="select-wrapper">
+                      <select id="installationTiming" name="installationTiming">
+                        <option value="flexible">Flexible Scheduling</option>
+                        <option value="standard" selected>
+                          Within 1–3 Months
+                        </option>
+                        <option value="priority">Within 2–4 Weeks</option>
+                        <option value="urgent">As Soon as Possible</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="replacementReason">Primary Goal</label>
+                    <div class="select-wrapper">
+                      <select id="replacementReason" name="replacementReason">
+                        <option value="efficiency" selected>
+                          Improve Energy Efficiency
+                        </option>
+                        <option value="damage">Replace Damaged Windows</option>
+                        <option value="drafts">Reduce Drafts</option>
+                        <option value="appearance">Improve Appearance</option>
+                        <option value="noise">Reduce Outside Noise</option>
+                        <option value="renovation">Complete a Renovation</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <section class="form-card">
+                <div class="card-heading">
+                  <div class="card-number">02</div>
+
+                  <div>
+                    <h3>Window Selection</h3>
+                    <p>
+                      Choose the window quantity, style, size, and frame
+                      material.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="quantity-highlight">
+                  <div>
+                    <label for="windowQuantity">Number of Windows</label>
+                    <p>Enter the total number of windows being replaced.</p>
+                  </div>
+
+                  <div class="quantity-control">
+                    <button
+                      type="button"
+                      class="quantity-button"
+                      id="decreaseWindowQuantity"
+                      aria-label="Decrease window quantity"
+                    >
+                      −
+                    </button>
+
+                    <input
+                      type="number"
+                      id="windowQuantity"
+                      name="windowQuantity"
+                      min="1"
+                      max="50"
+                      value="8"
+                      inputmode="numeric"
+                    />
+
+                    <button
+                      type="button"
+                      class="quantity-button"
+                      id="increaseWindowQuantity"
+                      aria-label="Increase window quantity"
+                    >
+                      +
+                    </button>
+                  </div>
+                </div>
+
+                <div class="option-section">
+                  <div class="option-heading">
+                    <h4>Primary Window Style</h4>
+                    <p>Select the main style included in the estimate.</p>
+                  </div>
+
+                  <div class="visual-option-grid window-style-grid">
+                    <label class="visual-option-card">
+                      <input
+                        type="radio"
+                        name="windowStyle"
+                        value="single-hung"
+                      />
+
+                      <span class="visual-option-content">
+                        <span class="window-icon single-hung-icon">
+                          <span class="window-icon-frame">
+                            <span class="horizontal-divider"></span>
+                          </span>
+                        </span>
+
+                        <span class="visual-option-copy">
+                          <strong>Single-Hung</strong>
+                          <small>Simple and cost-effective</small>
+                        </span>
+
+                        <span class="selection-indicator"></span>
+                      </span>
+                    </label>
+
+                    <label class="visual-option-card selected-by-default">
+                      <input
+                        type="radio"
+                        name="windowStyle"
+                        value="double-hung"
+                        checked
+                      />
+
+                      <span class="visual-option-content">
+                        <span class="window-icon double-hung-icon">
+                          <span class="window-icon-frame">
+                            <span class="horizontal-divider"></span>
+                            <span class="sash-line sash-line-top"></span>
+                            <span class="sash-line sash-line-bottom"></span>
+                          </span>
+                        </span>
+
+                        <span class="visual-option-copy">
+                          <strong>Double-Hung</strong>
+                          <small>Popular and easy to clean</small>
+                        </span>
+
+                        <span class="selection-indicator"></span>
+                      </span>
+                    </label>
+
+                    <label class="visual-option-card">
+                      <input
+                        type="radio"
+                        name="windowStyle"
+                        value="casement"
+                      />
+
+                      <span class="visual-option-content">
+                        <span class="window-icon casement-icon">
+                          <span class="window-icon-frame">
+                            <span class="vertical-divider"></span>
+                            <span class="casement-angle"></span>
+                          </span>
+                        </span>
+
+                        <span class="visual-option-copy">
+                          <strong>Casement</strong>
+                          <small>Excellent ventilation and seal</small>
+                        </span>
+
+                        <span class="selection-indicator"></span>
+                      </span>
+                    </label>
+
+                    <label class="visual-option-card">
+                      <input
+                        type="radio"
+                        name="windowStyle"
+                        value="sliding"
+                      />
+
+                      <span class="visual-option-content">
+                        <span class="window-icon sliding-icon">
+                          <span class="window-icon-frame">
+                            <span class="vertical-divider"></span>
+                            <span class="slide-arrow">↔</span>
+                          </span>
+                        </span>
+
+                        <span class="visual-option-copy">
+                          <strong>Sliding</strong>
+                          <small>Wide view and smooth operation</small>
+                        </span>
+
+                        <span class="selection-indicator"></span>
+                      </span>
+                    </label>
+
+                    <label class="visual-option-card">
+                      <input
+                        type="radio"
+                        name="windowStyle"
+                        value="picture"
+                      />
+
+                      <span class="visual-option-content">
+                        <span class="window-icon picture-icon">
+                          <span class="window-icon-frame">
+                            <span class="picture-glow"></span>
+                          </span>
+                        </span>
+
+                        <span class="visual-option-copy">
+                          <strong>Picture</strong>
+                          <small>Fixed glass with maximum views</small>
+                        </span>
+
+                        <span class="selection-indicator"></span>
+                      </span>
+                    </label>
+
+                    <label class="visual-option-card">
+                      <input
+                        type="radio"
+                        name="windowStyle"
+                        value="bay-bow"
+                      />
+
+                      <span class="visual-option-content">
+                        <span class="window-icon bay-window-icon">
+                          <span class="bay-panel bay-panel-left"></span>
+                          <span class="bay-panel bay-panel-center"></span>
+                          <span class="bay-panel bay-panel-right"></span>
+                        </span>
+
+                        <span class="visual-option-copy">
+                          <strong>Bay or Bow</strong>
+                          <small>Premium projecting window</small>
+                        </span>
+
+                        <span class="selection-indicator"></span>
+                      </span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="form-grid form-grid-two">
+                  <div class="form-group">
+                    <label for="windowSize">Window Size</label>
+                    <div class="select-wrapper">
+                      <select id="windowSize" name="windowSize">
+                        <option value="standard" selected>
+                          Standard Residential Size
+                        </option>
+                        <option value="large">Large Window</option>
+                        <option value="oversized">Oversized Window</option>
+                        <option value="custom">Custom Dimensions</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="frameMaterial">Frame Material</label>
+                    <div class="select-wrapper">
+                      <select id="frameMaterial" name="frameMaterial">
+                        <option value="vinyl" selected>Vinyl</option>
+                        <option value="aluminum">Aluminum</option>
+                        <option value="composite">Composite</option>
+                        <option value="fiberglass">Fiberglass</option>
+                        <option value="wood">Wood</option>
+                        <option value="wood-clad">Wood-Clad</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="info-banner">
+                  <span class="info-banner-icon" aria-hidden="true">i</span>
+                  <p>
+                    This demo uses one primary window configuration for a clean,
+                    fast estimate. A contractor can customize the final mix
+                    during an on-site consultation.
+                  </p>
+                </div>
+              </section>
+
+              <section class="form-card">
+                <div class="card-heading">
+                  <div class="card-number">03</div>
+
+                  <div>
+                    <h3>Glass & Energy Efficiency</h3>
+                    <p>
+                      Select a glass package and any performance upgrades.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="package-grid">
+                  <label class="package-card">
+                    <input
+                      type="radio"
+                      name="glassPackage"
+                      value="standard"
+                    />
+
+                    <span class="package-card-content">
+                      <span class="package-label">Essential</span>
+                      <span class="package-icon" aria-hidden="true">◫</span>
+                      <strong>Standard Efficiency</strong>
+                      <small>Double-pane insulated glass</small>
+
+                      <span class="package-features">
+                        <span>✓ Basic weather sealing</span>
+                        <span>✓ Reliable everyday performance</span>
+                        <span>✓ Budget-friendly choice</span>
+                      </span>
+
+                      <span class="package-select-text">Select Package</span>
+                    </span>
+                  </label>
+
+                  <label class="package-card recommended-package">
+                    <input
+                      type="radio"
+                      name="glassPackage"
+                      value="enhanced"
+                      checked
+                    />
+
+                    <span class="package-card-content">
+                      <span class="recommended-badge">Most Popular</span>
+                      <span class="package-label">Enhanced</span>
+                      <span class="package-icon" aria-hidden="true">❄</span>
+                      <strong>Enhanced Efficiency</strong>
+                      <small>Low-E double-pane with argon gas</small>
+
+                      <span class="package-features">
+                        <span>✓ Improved thermal performance</span>
+                        <span>✓ Helps reduce heat transfer</span>
+                        <span>✓ Strong value for most homes</span>
+                      </span>
+
+                      <span class="package-select-text">Selected</span>
+                    </span>
+                  </label>
+
+                  <label class="package-card">
+                    <input
+                      type="radio"
+                      name="glassPackage"
+                      value="premium"
+                    />
+
+                    <span class="package-card-content">
+                      <span class="package-label">Premium</span>
+                      <span class="package-icon" aria-hidden="true">✦</span>
+                      <strong>Premium Efficiency</strong>
+                      <small>Triple-pane advanced glass system</small>
+
+                      <span class="package-features">
+                        <span>✓ Maximum insulation</span>
+                        <span>✓ Improved sound reduction</span>
+                        <span>✓ Ideal for demanding climates</span>
+                      </span>
+
+                      <span class="package-select-text">Select Package</span>
+                    </span>
+                  </label>
+                </div>
+
+                <div class="option-section compact-option-section">
+                  <div class="option-heading">
+                    <h4>Optional Glass Upgrades</h4>
+                    <p>Add specialized performance where needed.</p>
+                  </div>
+
+                  <div class="checkbox-grid">
+                    <label class="checkbox-option">
+                      <input
+                        type="checkbox"
+                        id="privacyGlass"
+                        name="glassUpgrades"
+                        value="privacy"
+                      />
+
+                      <span class="custom-checkbox"></span>
+
+                      <span class="checkbox-copy">
+                        <strong>Privacy Glass</strong>
+                        <small>Ideal for bathrooms and private spaces</small>
+                      </span>
+                    </label>
+
+                    <label class="checkbox-option">
+                      <input
+                        type="checkbox"
+                        id="temperedGlass"
+                        name="glassUpgrades"
+                        value="tempered"
+                      />
+
+                      <span class="custom-checkbox"></span>
+
+                      <span class="checkbox-copy">
+                        <strong>Tempered Safety Glass</strong>
+                        <small>Added protection for vulnerable locations</small>
+                      </span>
+                    </label>
+
+                    <label class="checkbox-option">
+                      <input
+                        type="checkbox"
+                        id="soundControlGlass"
+                        name="glassUpgrades"
+                        value="sound-control"
+                      />
+
+                      <span class="custom-checkbox"></span>
+
+                      <span class="checkbox-copy">
+                        <strong>Sound-Control Glass</strong>
+                        <small>Helps reduce traffic and neighborhood noise</small>
+                      </span>
+                    </label>
+
+                    <label class="checkbox-option">
+                      <input
+                        type="checkbox"
+                        id="impactGlass"
+                        name="glassUpgrades"
+                        value="impact"
+                      />
+
+                      <span class="custom-checkbox"></span>
+
+                      <span class="checkbox-copy">
+                        <strong>Impact-Resistant Glass</strong>
+                        <small>Enhanced storm and security protection</small>
+                      </span>
+                    </label>
+                  </div>
+                </div>
+              </section>
+
+              <section class="form-card">
+                <div class="card-heading">
+                  <div class="card-number">04</div>
+
+                  <div>
+                    <h3>Installation & Removal</h3>
+                    <p>
+                      Choose the installation approach and existing-window
+                      services.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="installation-method-grid">
+                  <label class="installation-card">
+                    <input
+                      type="radio"
+                      name="installationMethod"
+                      value="insert"
+                      checked
+                    />
+
+                    <span class="installation-card-content">
+                      <span class="installation-icon" aria-hidden="true">▣</span>
+
+                      <span class="installation-copy">
+                        <strong>Insert Installation</strong>
+                        <small>
+                          Replacement window installed within the existing
+                          frame.
+                        </small>
+                      </span>
+
+                      <span class="installation-details">
+                        <span>Lower labor cost</span>
+                        <span>Faster installation</span>
+                        <span>Minimal interior disturbance</span>
+                      </span>
+
+                      <span class="selection-indicator"></span>
+                    </span>
+                  </label>
+
+                  <label class="installation-card">
+                    <input
+                      type="radio"
+                      name="installationMethod"
+                      value="full-frame"
+                    />
+
+                    <span class="installation-card-content">
+                      <span class="installation-icon" aria-hidden="true">▦</span>
+
+                      <span class="installation-copy">
+                        <strong>Full-Frame Installation</strong>
+                        <small>
+                          Entire window unit and existing frame are removed.
+                        </small>
+                      </span>
+
+                      <span class="installation-details">
+                        <span>Best for damaged frames</span>
+                        <span>Includes new flashing</span>
+                        <span>More complete replacement</span>
+                      </span>
+
+                      <span class="selection-indicator"></span>
+                    </span>
+                  </label>
+
+                  <label class="installation-card">
+                    <input
+                      type="radio"
+                      name="installationMethod"
+                      value="unsure"
+                    />
+
+                    <span class="installation-card-content">
+                      <span class="installation-icon" aria-hidden="true">?</span>
+
+                      <span class="installation-copy">
+                        <strong>Not Sure Yet</strong>
+                        <small>
+                          Use a planning allowance until the frames are
+                          inspected.
+                        </small>
+                      </span>
+
+                      <span class="installation-details">
+                        <span>Balanced estimate</span>
+                        <span>On-site inspection recommended</span>
+                        <span>Final method determined later</span>
+                      </span>
+
+                      <span class="selection-indicator"></span>
+                    </span>
+                  </label>
+                </div>
+
+                <div class="form-grid form-grid-two">
+                  <div class="form-group">
+                    <label for="removalCondition">Removal Complexity</label>
+                    <div class="select-wrapper">
+                      <select id="removalCondition" name="removalCondition">
+                        <option value="standard" selected>
+                          Standard Removal
+                        </option>
+                        <option value="difficult">
+                          Difficult or Damaged Frames
+                        </option>
+                        <option value="storm">
+                          Existing Storm Windows
+                        </option>
+                        <option value="metal">
+                          Older Metal Frame Removal
+                        </option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="accessLevel">Installation Access</label>
+                    <div class="select-wrapper">
+                      <select id="accessLevel" name="accessLevel">
+                        <option value="easy" selected>
+                          Easy Ground-Level Access
+                        </option>
+                        <option value="mixed">
+                          Ground and Second Floor
+                        </option>
+                        <option value="upper">
+                          Mostly Upper-Floor Windows
+                        </option>
+                        <option value="difficult">
+                          Difficult Access or Limited Workspace
+                        </option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="checkbox-grid service-checkbox-grid">
+                  <label class="checkbox-option">
+                    <input
+                      type="checkbox"
+                      id="removalDisposal"
+                      name="installationServices"
+                      value="disposal"
+                      checked
+                    />
+
+                    <span class="custom-checkbox"></span>
+
+                    <span class="checkbox-copy">
+                      <strong>Removal & Disposal</strong>
+                      <small>Contractor hauls away old window materials</small>
+                    </span>
+                  </label>
+
+                  <label class="checkbox-option">
+                    <input
+                      type="checkbox"
+                      id="minorRotRepair"
+                      name="installationServices"
+                      value="rot-repair"
+                    />
+
+                    <span class="custom-checkbox"></span>
+
+                    <span class="checkbox-copy">
+                      <strong>Minor Rot Repair Allowance</strong>
+                      <small>Planning allowance for limited wood damage</small>
+                    </span>
+                  </label>
+                </div>
+              </section>
+
+              <section class="form-card">
+                <div class="card-heading">
+                  <div class="card-number">05</div>
+
+                  <div>
+                    <h3>Finishing & Upgrades</h3>
+                    <p>
+                      Add appearance, trim, screen, and finishing options.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="checkbox-grid upgrades-grid">
+                  <label class="upgrade-card">
+                    <input
+                      type="checkbox"
+                      id="exteriorTrim"
+                      name="upgrades"
+                      value="exterior-trim"
+                    />
+
+                    <span class="upgrade-card-content">
+                      <span class="upgrade-icon" aria-hidden="true">▱</span>
+
+                      <span class="upgrade-copy">
+                        <strong>Exterior Trim Wrap</strong>
+                        <small>Finished exterior protection and appearance</small>
+                      </span>
+
+                      <span class="custom-checkbox"></span>
+                    </span>
+                  </label>
+
+                  <label class="upgrade-card">
+                    <input
+                      type="checkbox"
+                      id="interiorTrim"
+                      name="upgrades"
+                      value="interior-trim"
+                    />
+
+                    <span class="upgrade-card-content">
+                      <span class="upgrade-icon" aria-hidden="true">⌂</span>
+
+                      <span class="upgrade-copy">
+                        <strong>Interior Trim Finish</strong>
+                        <small>New casing and paint-ready interior finish</small>
+                      </span>
+
+                      <span class="custom-checkbox"></span>
+                    </span>
+                  </label>
+
+                  <label class="upgrade-card">
+                    <input
+                      type="checkbox"
+                      id="windowScreens"
+                      name="upgrades"
+                      value="screens"
+                      checked
+                    />
+
+                    <span class="upgrade-card-content">
+                      <span class="upgrade-icon" aria-hidden="true">▦</span>
+
+                      <span class="upgrade-copy">
+                        <strong>Window Screens</strong>
+                        <small>Standard fitted insect screens</small>
+                      </span>
+
+                      <span class="custom-checkbox"></span>
+                    </span>
+                  </label>
+
+                  <label class="upgrade-card">
+                    <input
+                      type="checkbox"
+                      id="decorativeGrids"
+                      name="upgrades"
+                      value="grids"
+                    />
+
+                    <span class="upgrade-card-content">
+                      <span class="upgrade-icon" aria-hidden="true">⊞</span>
+
+                      <span class="upgrade-copy">
+                        <strong>Decorative Grids</strong>
+                        <small>Classic between-glass grid pattern</small>
+                      </span>
+
+                      <span class="custom-checkbox"></span>
+                    </span>
+                  </label>
+
+                  <label class="upgrade-card">
+                    <input
+                      type="checkbox"
+                      id="premiumColor"
+                      name="upgrades"
+                      value="premium-color"
+                    />
+
+                    <span class="upgrade-card-content">
+                      <span class="upgrade-icon" aria-hidden="true">◐</span>
+
+                      <span class="upgrade-copy">
+                        <strong>Premium Frame Color</strong>
+                        <small>Black, bronze, woodgrain, or custom finish</small>
+                      </span>
+
+                      <span class="custom-checkbox"></span>
+                    </span>
+                  </label>
+
+                  <label class="upgrade-card">
+                    <input
+                      type="checkbox"
+                      id="premiumHardware"
+                      name="upgrades"
+                      value="hardware"
+                    />
+
+                    <span class="upgrade-card-content">
+                      <span class="upgrade-icon" aria-hidden="true">⚙</span>
+
+                      <span class="upgrade-copy">
+                        <strong>Premium Hardware</strong>
+                        <small>Upgraded locks, handles, and finishes</small>
+                      </span>
+
+                      <span class="custom-checkbox"></span>
+                    </span>
+                  </label>
+                </div>
+              </section>
+
+              <section class="form-card final-preference-card">
+                <div class="card-heading">
+                  <div class="card-number">06</div>
+
+                  <div>
+                    <h3>Estimate Preferences</h3>
+                    <p>
+                      Select a warranty level and preferred payment approach.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="form-grid form-grid-two">
+                  <div class="form-group">
+                    <label for="warrantyOption">Warranty Option</label>
+                    <div class="select-wrapper">
+                      <select id="warrantyOption" name="warrantyOption">
+                        <option value="standard" selected>
+                          Standard Manufacturer & Labor Warranty
+                        </option>
+                        <option value="extended">
+                          Extended Workmanship Warranty
+                        </option>
+                        <option value="premium">
+                          Premium Protection Plan
+                        </option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="paymentPreference">Payment Preference</label>
+                    <div class="select-wrapper">
+                      <select
+                        id="paymentPreference"
+                        name="paymentPreference"
+                      >
+                        <option value="cash" selected>
+                          Cash or Standard Payment
+                        </option>
+                        <option value="finance-36">
+                          Financing Estimate — 36 Months
+                        </option>
+                        <option value="finance-60">
+                          Financing Estimate — 60 Months
+                        </option>
+                        <option value="finance-84">
+                          Financing Estimate — 84 Months
+                        </option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="estimate-disclaimer">
+                  <span class="estimate-disclaimer-icon" aria-hidden="true">
+                    !
+                  </span>
+
+                  <p>
+                    This estimator provides a planning range only. Final pricing
+                    requires exact measurements, product selection, and an
+                    on-site evaluation.
+                  </p>
+                </div>
+              </section>
+            </form>
+
+            <aside class="estimate-sidebar">
+              <div class="estimate-panel">
+                <div class="estimate-panel-header">
+                  <div>
+                    <span class="estimate-label">Your Planning Estimate</span>
+                    <h2>Window Replacement</h2>
+                  </div>
+
+                  <span class="estimate-live-badge">
+                    <span class="live-badge-dot"></span>
+                    Live
+                  </span>
+                </div>
+
+                <div class="estimate-total-card">
+                  <span class="estimate-total-label">
+                    Recommended Planning Budget
+                  </span>
+
+                  <div class="estimate-total" id="recommendedEstimate">
+                    $9,840
+                  </div>
+
+                  <div class="estimate-range">
+                    <span id="lowEstimate">$8,360</span>
+                    <span class="range-divider"></span>
+                    <span id="highEstimate">$11,320</span>
+                  </div>
+
+                  <p>
+                    Estimated range based on your current selections.
+                  </p>
+                </div>
+
+                <div class="project-summary">
+                  <div class="summary-item">
+                    <span class="summary-icon" aria-hidden="true">▦</span>
+                    <div>
+                      <small>Windows</small>
+                      <strong id="summaryWindowCount">8 Double-Hung</strong>
+                    </div>
+                  </div>
+
+                  <div class="summary-item">
+                    <span class="summary-icon" aria-hidden="true">◫</span>
+                    <div>
+                      <small>Frame</small>
+                      <strong id="summaryFrameMaterial">Vinyl</strong>
+                    </div>
+                  </div>
+
+                  <div class="summary-item">
+                    <span class="summary-icon" aria-hidden="true">❄</span>
+                    <div>
+                      <small>Glass</small>
+                      <strong id="summaryGlassPackage">
+                        Enhanced Efficiency
+                      </strong>
+                    </div>
+                  </div>
+
+                  <div class="summary-item">
+                    <span class="summary-icon" aria-hidden="true">⚒</span>
+                    <div>
+                      <small>Installation</small>
+                      <strong id="summaryInstallationMethod">
+                        Insert Installation
+                      </strong>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="estimate-breakdown">
+                  <div class="breakdown-heading">
+                    <h3>Estimate Breakdown</h3>
+                    <span>Planning values</span>
+                  </div>
+
+                  <div class="breakdown-list">
+                    <div class="breakdown-row">
+                      <span>Window Materials</span>
+                      <strong id="materialCost">$5,440</strong>
+                    </div>
+
+                    <div class="breakdown-row">
+                      <span>Installation Labor</span>
+                      <strong id="laborCost">$2,240</strong>
+                    </div>
+
+                    <div class="breakdown-row">
+                      <span>Removal & Disposal</span>
+                      <strong id="removalCost">$480</strong>
+                    </div>
+
+                    <div class="breakdown-row">
+                      <span>Glass & Efficiency Upgrades</span>
+                      <strong id="glassUpgradeCost">$960</strong>
+                    </div>
+
+                    <div class="breakdown-row">
+                      <span>Finishing & Optional Upgrades</span>
+                      <strong id="optionalUpgradeCost">$320</strong>
+                    </div>
+
+                    <div class="breakdown-row">
+                      <span>Access & Market Adjustments</span>
+                      <strong id="adjustmentCost">$400</strong>
+                    </div>
+                  </div>
+
+                  <div class="breakdown-total">
+                    <span>Estimated Total</span>
+                    <strong id="breakdownTotal">$9,840</strong>
+                  </div>
+                </div>
+
+                <div class="payment-summary">
+                  <div class="payment-heading">
+                    <span class="payment-icon" aria-hidden="true">$</span>
+                    <div>
+                      <h3>Payment Summary</h3>
+                      <p id="paymentSummaryDescription">
+                        Typical contractor deposit structure
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="payment-grid">
+                    <div>
+                      <small id="paymentPrimaryLabel">Estimated Deposit</small>
+                      <strong id="paymentPrimaryValue">$2,952</strong>
+                    </div>
+
+                    <div>
+                      <small id="paymentSecondaryLabel">Remaining Balance</small>
+                      <strong id="paymentSecondaryValue">$6,888</strong>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="timeline-card">
+                  <div class="timeline-heading">
+                    <span class="timeline-icon" aria-hidden="true">◷</span>
+                    <div>
+                      <h3>Estimated Timeline</h3>
+                      <p>Based on quantity and installation complexity</p>
+                    </div>
+                  </div>
+
+                  <div class="timeline-grid">
+                    <div class="timeline-stat">
+                      <small>Recommended Crew</small>
+                      <strong id="estimatedCrew">2–3 Installers</strong>
+                    </div>
+
+                    <div class="timeline-stat">
+                      <small>On-Site Installation</small>
+                      <strong id="installationDays">1–2 Days</strong>
+                    </div>
+
+                    <div class="timeline-stat timeline-stat-wide">
+                      <small>Estimated Planning Window</small>
+                      <strong id="planningTimeline">4–8 Weeks</strong>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="recommendations-card">
+                  <div class="recommendations-heading">
+                    <span class="recommendations-icon" aria-hidden="true">✦</span>
+                    <div>
+                      <h3>Smart Recommendations</h3>
+                      <p>Suggestions based on your selections</p>
+                    </div>
+                  </div>
+
+                  <ul id="recommendationsList">
+                    <li>
+                      Enhanced Low-E glass offers a strong balance of comfort,
+                      efficiency, and value.
+                    </li>
+                    <li>
+                      Insert installation is usually appropriate when existing
+                      frames remain structurally sound.
+                    </li>
+                    <li>
+                      Professional measurements should be completed before
+                      ordering replacement windows.
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="estimate-actions">
+                  <button
+                    type="button"
+                    class="primary-action-button"
+                    id="printEstimateButton"
+                  >
+                    <span aria-hidden="true">▣</span>
+                    Print Estimate
+                  </button>
+
+                  <button
+                    type="button"
+                    class="secondary-action-button"
+                    id="resetEstimatorButton"
+                  >
+                    <span aria-hidden="true">↻</span>
+                    Reset
+                  </button>
+                </div>
+
+                <p class="sidebar-disclaimer">
+                  Prices are illustrative and may vary by manufacturer,
+                  contractor, property condition, exact measurements, and local
+                  requirements.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="process-section">
+        <div class="process-container">
+          <div class="process-heading">
+            <span class="section-kicker">What Happens Next</span>
+            <h2>From Estimate to Installation</h2>
+            <p>
+              A professional window replacement process typically follows these
+              four steps.
+            </p>
+          </div>
+
+          <div class="process-grid">
+            <article class="process-card">
+              <span class="process-step">01</span>
+              <span class="process-icon" aria-hidden="true">▤</span>
+              <h3>Plan Your Budget</h3>
+              <p>
+                Use this estimate to compare materials, glass packages, and
+                installation options.
+              </p>
+            </article>
+
+            <article class="process-card">
+              <span class="process-step">02</span>
+              <span class="process-icon" aria-hidden="true">⌂</span>
+              <h3>Schedule an Inspection</h3>
+              <p>
+                A contractor reviews the openings, existing frames, access, and
+                property conditions.
+              </p>
+            </article>
+
+            <article class="process-card">
+              <span class="process-step">03</span>
+              <span class="process-icon" aria-hidden="true">⌖</span>
+              <h3>Confirm Measurements</h3>
+              <p>
+                Exact measurements and final product selections are documented
+                before ordering.
+              </p>
+            </article>
+
+            <article class="process-card">
+              <span class="process-step">04</span>
+              <span class="process-icon" aria-hidden="true">✓</span>
+              <h3>Complete Installation</h3>
+              <p>
+                The installation crew removes old units, installs the new
+                windows, and completes finishing work.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="print-estimate" aria-hidden="true">
+        <div class="print-header">
+          <div>
+            <span class="print-brand-name">ClearView Window Solutions</span>
+            <h1>Window Replacement Planning Estimate</h1>
+          </div>
+
+          <div class="print-date">
+            <span>Estimate Date</span>
+            <strong id="printEstimateDate">—</strong>
+          </div>
+        </div>
+
+        <div class="print-summary-grid">
+          <div class="print-summary-item">
+            <span>Property Type</span>
+            <strong id="printPropertyType">Single-Family Home</strong>
+          </div>
+
+          <div class="print-summary-item">
+            <span>Window Quantity</span>
+            <strong id="printWindowQuantity">8</strong>
+          </div>
+
+          <div class="print-summary-item">
+            <span>Window Style</span>
+            <strong id="printWindowStyle">Double-Hung</strong>
+          </div>
+
+          <div class="print-summary-item">
+            <span>Frame Material</span>
+            <strong id="printFrameMaterial">Vinyl</strong>
+          </div>
+
+          <div class="print-summary-item">
+            <span>Glass Package</span>
+            <strong id="printGlassPackage">Enhanced Efficiency</strong>
+          </div>
+
+          <div class="print-summary-item">
+            <span>Installation Method</span>
+            <strong id="printInstallationMethod">Insert Installation</strong>
+          </div>
+        </div>
+
+        <div class="print-total-section">
+          <span>Recommended Planning Budget</span>
+          <strong id="printRecommendedEstimate">$9,840</strong>
+          <p>
+            Estimated Range:
+            <span id="printEstimateRange">$8,360–$11,320</span>
+          </p>
+        </div>
+
+        <div class="print-content-grid">
+          <div class="print-breakdown-section">
+            <h2>Estimate Breakdown</h2>
+
+            <div class="print-breakdown-row">
+              <span>Window Materials</span>
+              <strong id="printMaterialCost">$5,440</strong>
+            </div>
+
+            <div class="print-breakdown-row">
+              <span>Installation Labor</span>
+              <strong id="printLaborCost">$2,240</strong>
+            </div>
+
+            <div class="print-breakdown-row">
+              <span>Removal & Disposal</span>
+              <strong id="printRemovalCost">$480</strong>
+            </div>
+
+            <div class="print-breakdown-row">
+              <span>Glass & Efficiency Upgrades</span>
+              <strong id="printGlassUpgradeCost">$960</strong>
+            </div>
+
+            <div class="print-breakdown-row">
+              <span>Finishing & Optional Upgrades</span>
+              <strong id="printOptionalUpgradeCost">$320</strong>
+            </div>
+
+            <div class="print-breakdown-row">
+              <span>Access & Market Adjustments</span>
+              <strong id="printAdjustmentCost">$400</strong>
+            </div>
+
+            <div class="print-breakdown-total">
+              <span>Estimated Total</span>
+              <strong id="printBreakdownTotal">$9,840</strong>
+            </div>
+          </div>
+
+          <div class="print-timeline-section">
+            <h2>Estimated Timeline</h2>
+
+            <div class="print-detail-row">
+              <span>Recommended Crew</span>
+              <strong id="printEstimatedCrew">2–3 Installers</strong>
+            </div>
+
+            <div class="print-detail-row">
+              <span>On-Site Installation</span>
+              <strong id="printInstallationDays">1–2 Days</strong>
+            </div>
+
+            <div class="print-detail-row">
+              <span>Planning Window</span>
+              <strong id="printPlanningTimeline">4–8 Weeks</strong>
+            </div>
+
+            <div class="print-detail-row">
+              <span id="printPaymentPrimaryLabel">Estimated Deposit</span>
+              <strong id="printPaymentPrimaryValue">$2,952</strong>
+            </div>
+
+            <div class="print-detail-row">
+              <span id="printPaymentSecondaryLabel">Remaining Balance</span>
+              <strong id="printPaymentSecondaryValue">$6,888</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="print-recommendations-section">
+          <h2>Recommendations</h2>
+          <ul id="printRecommendationsList">
+            <li>
+              Enhanced Low-E glass offers a strong balance of comfort,
+              efficiency, and value.
+            </li>
+            <li>
+              Insert installation is usually appropriate when existing frames
+              remain structurally sound.
+            </li>
+            <li>
+              Professional measurements should be completed before ordering
+              replacement windows.
+            </li>
+          </ul>
+        </div>
+
+        <div class="print-notes">
+          <h2>Important Estimate Notes</h2>
+          <p>
+            This document is a preliminary planning estimate and is not a final
+            contract or guaranteed quotation. Final pricing requires accurate
+            measurements, confirmation of product specifications, review of
+            existing frame conditions, and verification of local labor and
+            permit requirements.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <span class="footer-brand-icon" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+
+          <div>
+            <strong>ClearView Window Solutions</strong>
+            <span>Comfort, efficiency, and a clearer view.</span>
+          </div>
+        </div>
+
+        <p>
+          This estimator is for preliminary planning purposes and does not
+          replace an in-home consultation or written contractor proposal.
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <div
+    class="reset-modal"
+    id="resetModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="resetModalTitle"
+    aria-hidden="true"
+  >
+    <div class="reset-modal-backdrop" data-close-modal></div>
+
+    <div class="reset-modal-content">
+      <button
+        type="button"
+        class="modal-close-button"
+        aria-label="Close reset confirmation"
+        data-close-modal
+      >
+        ×
+      </button>
+
+      <span class="modal-icon" aria-hidden="true">↻</span>
+
+      <h2 id="resetModalTitle">Reset the estimator?</h2>
+
+      <p>
+        Your current window selections and estimate will return to the default
+        settings.
+      </p>
+
+      <div class="modal-actions">
+        <button type="button" class="modal-cancel-button" data-close-modal>
+          Keep Estimate
+        </button>
+
+        <button type="button" class="modal-confirm-button" id="confirmResetButton">
+          Reset Everything
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
